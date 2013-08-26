@@ -9,6 +9,8 @@ Mozilla does not currently have the resources to maintain BrowserQuest, but you 
 
 **Korean**
 * Burger Burger Online: http://burgerburger.kr
+  * Community: http://asky.freethinker.kr
+  * English is being added
   * Older source: https://github.com/browserquest/BrowserQuest-Asky
 
 
