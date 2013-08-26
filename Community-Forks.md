@@ -3,6 +3,7 @@ Thanks for taking a look at the source code for BrowserQuest!  BrowserQuest was 
 Mozilla does not currently have the resources to maintain BrowserQuest, but you should check out some of these amazing community forks instead!
 
 * [browserquest/browserquest](https://github.com/browserquest/BrowserQuest)
+* [browserquest/browserquest-asky](https://github.com/browserquest/BrowserQuest-Asky)
 * [Android Client](https://svn.strasweb.fr/listing.php?repname=Pierre+Rudloff&path=%2Fbrowserquest%2F)
 
 Feel free to add your fork to the list!
