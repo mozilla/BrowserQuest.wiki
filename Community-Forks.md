@@ -4,11 +4,12 @@ Mozilla does not currently have the resources to maintain BrowserQuest, but you 
 
 **English**
 
-* [browserquest/browserquest](https://github.com/browserquest/BrowserQuest)
-* [Android Client](https://svn.strasweb.fr/listing.php?repname=Pierre+Rudloff&path=%2Fbrowserquest%2F)
+* [browserquest/browserquest](https://github.com/browserquest/BrowserQuest) - The general development group
+* [BrowserQuest for Android](https://svn.strasweb.fr/listing.php?repname=Pierre+Rudloff&path=%2Fbrowserquest%2F) - BrowserQuest client, in the Android store
+* [ParticleQuest](https://github.com/particlequest/ParticleQuest) - Making particle physics fun. The goal of this project is to create a science based story modifying BrowserQuest.
 
 **Korean**
-* Burger Burger Online: http://burgerburger.kr
+* Burger Burger Online: http://burgerburger.kr - Extremely well developed, significantly expanded from the original BrowserQuest
   * Community: http://asky.freethinker.kr
   * English is being added
   * Older source: https://github.com/browserquest/BrowserQuest-Asky
