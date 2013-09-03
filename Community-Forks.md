@@ -1,6 +1,6 @@
-Thanks for taking a look at the source code for BrowserQuest!  BrowserQuest was developed by [Little Workshop](http://www.littleworkshop.fr/) on behalf of Mozilla to showcase how the Web is the ultimate cross platform for games.  Feel free to add your fork to the [wiki](https://github.com/mozilla/BrowserQuest/wiki/Community-Forks)!
+Thanks for taking a look at the source code for BrowserQuest!  BrowserQuest was developed by [Little Workshop](http://www.littleworkshop.fr/) on behalf of Mozilla to showcase how the Web is the ultimate cross platform for games.
 
-Mozilla does not currently have the resources to maintain BrowserQuest, but you should check out some of these amazing community forks instead!
+Mozilla does not currently have the resources to maintain BrowserQuest, but you should check out some of these amazing community forks instead!  Feel free to add your fork to the [wiki](https://github.com/mozilla/BrowserQuest/wiki/Community-Forks).
 
 **English**
 
