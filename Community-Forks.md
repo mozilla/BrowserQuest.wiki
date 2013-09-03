@@ -10,6 +10,7 @@ Mozilla does not currently have the resources to maintain BrowserQuest, but you 
 * [BrowserQuest for Windows Phone](http://www.windowsphone.com/en-US/store/app/browserquest/9df4ba1e-fa73-40d1-b391-4773d287db35) - BrowserQuest, in Windows Phone store
 * [ParticleQuest](https://github.com/particlequest/ParticleQuest) - Making particle physics fun. The goal of this project is to create a science based story modifying BrowserQuest.
 * [sedrik/bqs](https://github.com/sedrik/bqs) - Erlang implementation of the BrowserQuest server
+* [chain710/browserquestcc](https://github.com/chain710/browserquestcc) - C++ implementation of the BrowserQuest server
 
 **Korean**
 * Burger Burger Online: http://burgerburger.kr - Extremely well developed, significantly expanded from the original BrowserQuest
