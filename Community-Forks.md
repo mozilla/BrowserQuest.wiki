@@ -26,6 +26,10 @@ Mozilla does not currently have the resources to maintain BrowserQuest, but you 
 **C++ based**
 * [chain710/browserquestcc](https://github.com/chain710/browserquestcc) - C++ implementation of the BrowserQuest server
 
+## Related
+
+* [HabitRPG](https://habitrpg.com/static/front) - A habit building program which treats your life like a Role Playing Game.
+  * Uses the BrowserQuest character icons (CC-licensed) for some of their stuff, and is looking to contribute back the icons they've developed since
 
 ## No longer actively developed
 
