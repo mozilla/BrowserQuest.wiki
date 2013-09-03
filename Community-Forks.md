@@ -15,7 +15,7 @@ Mozilla does not currently have the resources to maintain BrowserQuest, but you 
   * Older source: https://github.com/browserquest/BrowserQuest-Asky
 
 **Android**
-* [BrowserQuest for Android](https://svn.strasweb.fr/listing.php?repname=Pierre+Rudloff&path=%2Fbrowserquest%2F) - BrowserQuest client, in the Android store
+* [BrowserQuest for Android](https://svn.strasweb.fr/listing.php?repname=Pierre+Rudloff&path=%2Fbrowserquest%2F) - BrowserQuest client, [available in the Android store](https://play.google.com/store/apps/details?id=fr.strasweb.browserquest)
 
 **Windows Phone**
 * [BrowserQuest for Windows Phone](http://www.windowsphone.com/en-US/store/app/browserquest/9df4ba1e-fa73-40d1-b391-4773d287db35) - BrowserQuest, in Windows Phone store
