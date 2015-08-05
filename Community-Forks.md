@@ -7,6 +7,8 @@ Mozilla does not currently have the resources to maintain BrowserQuest, but you 
 * [browserquest/browserquest](https://github.com/browserquest/BrowserQuest) - The general development group
   * Running game here, you're welcome to join: http://browserquest.herokuapp.com/
 * [ParticleQuest](https://github.com/particlequest/ParticleQuest) - Making particle physics fun. The goal of this project is to create a science based story modifying BrowserQuest.
+* [nenuadrian/browserquest](https://github.com/nenuadrian/BrowserQuest) - 06.08.2015 - Original game brought up to date and upgraded to the latest SOCKET.IO plus other minor improvements
+  * Demo (not always online, sorry): http://browserquest.codevolution.com
 
 **Korean**
 * Burger Burger Online: http://burgerburger.kr - Extremely well developed, significantly expanded from the original BrowserQuest
