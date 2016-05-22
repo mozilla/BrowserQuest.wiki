@@ -38,3 +38,5 @@ Mozilla does not currently have the resources to maintain BrowserQuest, but you 
 **French**
 * UFB World: http://ufbteam.com/fr
   * Source: https://github.com/hackziner/ufbworld
+
+* Orientation : http://www.orientation.auvergne.fr/jeu/client/
