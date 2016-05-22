@@ -16,6 +16,9 @@ Mozilla does not currently have the resources to maintain BrowserQuest, but you 
   * English is being added
   * Older source: https://github.com/browserquest/BrowserQuest-Asky
 
+**Chinese**
+* BrowserQuest-PHP : http://www.workerman.net/demos/browserquest/ BrowserQuest reworked in php by Walkor
+  * Source : https://github.com/walkor/BrowserQuest-PHP
 **Android**
 * [BrowserQuest for Android](https://github.com/Rudloff/browserquest-android) - BrowserQuest client, [available in the Android store](https://play.google.com/store/apps/details?id=fr.strasweb.browserquest)
 
