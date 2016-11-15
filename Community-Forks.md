@@ -10,7 +10,7 @@ Mozilla does not currently have the resources to maintain BrowserQuest, but you 
 * [nenuadrian/browserquest](https://github.com/nenuadrian/BrowserQuest) - 06.08.2015 - Original game brought up to date and upgraded to the latest SOCKET.IO plus other minor improvements
   * Demo (not always online, sorry): http://browserquest.codevolution.com
 
-** French**
+**French**
 * Orientation : http://www.orientation.auvergne.fr/jeu/client/
 
 **Korean**
