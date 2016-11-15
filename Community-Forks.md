@@ -10,6 +10,9 @@ Mozilla does not currently have the resources to maintain BrowserQuest, but you 
 * [nenuadrian/browserquest](https://github.com/nenuadrian/BrowserQuest) - 06.08.2015 - Original game brought up to date and upgraded to the latest SOCKET.IO plus other minor improvements
   * Demo (not always online, sorry): http://browserquest.codevolution.com
 
+** French**
+* Orientation : http://www.orientation.auvergne.fr/jeu/client/
+
 **Korean**
 * Burger Burger Online: http://burgerburger.kr - Extremely well developed, significantly expanded from the original BrowserQuest
   * Community: http://asky.freethinker.kr
@@ -43,4 +46,3 @@ Mozilla does not currently have the resources to maintain BrowserQuest, but you 
 * UFB World: http://ufbteam.com/fr
   * Source: https://github.com/hackziner/ufbworld
 
-* Orientation : http://www.orientation.auvergne.fr/jeu/client/
