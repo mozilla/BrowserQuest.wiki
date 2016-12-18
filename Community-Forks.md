@@ -5,10 +5,11 @@ Mozilla does not currently have the resources to maintain BrowserQuest, but you 
 **English**
 
 * [browserquest/browserquest](https://github.com/browserquest/BrowserQuest) - The general development group
-  * Running game here, you're welcome to join: http://browserquest.herokuapp.com/
+* Running game here, you're welcome to join: http://browserquest.herokuapp.com/
 * [ParticleQuest](https://github.com/particlequest/ParticleQuest) - Making particle physics fun. The goal of this project is to create a science based story modifying BrowserQuest.
 * [nenuadrian/browserquest](https://github.com/nenuadrian/BrowserQuest) - 06.08.2015 - Original game brought up to date and upgraded to the latest SOCKET.IO plus other minor improvements
-  * Demo (not always online, sorry): http://browserquest.codevolution.com
+* Demo (not always online, sorry): http://browserquest.codevolution.com
+* [Tap Tap Adventure] - Extreme BrowserQuest expansion: http://taptapadventure.com
 
 **French**
 * Orientation : http://www.orientation.auvergne.fr/jeu/client/
@@ -26,6 +27,10 @@ Mozilla does not currently have the resources to maintain BrowserQuest, but you 
 
 **Android**
 * [BrowserQuest for Android](https://github.com/Rudloff/browserquest-android) - BrowserQuest client, [available in the Android store](https://play.google.com/store/apps/details?id=fr.strasweb.browserquest)
+* [Tap Tap Adventure] - BrowserQuest expansion to all major platforms [Click Here](https://play.google.com/store/apps/details?id=net.udeva.TTA)
+
+**iOS**
+* [Tap Tap Adventure] - BrowserQuest expansion to the iOS App Store [Click Here](https://itunes.apple.com/us/app/tta/id1168087792?ls=1&mt=8)
 
 **Windows Phone**
 * [BrowserQuest for Windows Phone](http://www.windowsphone.com/en-US/store/app/browserquest/9df4ba1e-fa73-40d1-b391-4773d287db35) - BrowserQuest, in Windows Phone store
