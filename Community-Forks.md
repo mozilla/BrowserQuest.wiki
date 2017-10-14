@@ -10,7 +10,7 @@ Mozilla does not currently have the resources to maintain BrowserQuest, but you 
 * [nenuadrian/browserquest](https://github.com/nenuadrian/BrowserQuest) - 06.08.2015 - Original game brought up to date and upgraded to the latest SOCKET.IO plus other minor improvements
 * Demo (not always online, sorry): http://browserquest.codevolution.com
 * Tap Tap Adventure - Extreme BrowserQuest expansion: http://taptapadventure.com
-* [0xMatt/BrowserQuest](https://github.com/0xMatt/BowserQuest) - BrowserQuest updated with modern development tools like webpack & converted to typescript.
+* [0xMatt/BrowserQuest](https://github.com/0xMatt/BrowserQuest) - BrowserQuest updated with modern development tools like webpack & converted to typescript.
 
 **French**
 * Orientation : http://www.orientation.auvergne.fr/jeu/client/
