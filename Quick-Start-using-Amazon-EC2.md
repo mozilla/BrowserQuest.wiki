@@ -16,6 +16,10 @@ apt-get install -y curl build-essential pkg-config bison git npm nodejs
 
 git clone https://github.com/mozilla/BrowserQuest.git
 
+sed -ie 's/"sanitizer": ">0"/"sanitizer": ">0.0.0"/g' package.json
+
+sed -ie 's/"memcache": ">0"/"memcache": ">0.0.0"/g' package.json
+
 npm install underscore log bison websocket websocket-server sanitizer memcache
 
 cd BrowserQuest/client
