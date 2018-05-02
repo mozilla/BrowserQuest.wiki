@@ -44,6 +44,8 @@ ln -s /usr/bin/nodejs /usr/bin/node
 
 screen -S client -dm bash -c "cd client;http-server"
 
+sed -ie "s/path.exists/fs.exists/g" server/js/map.js
+
 screen -S server -dm bash -c "node server/js/main.js"
 
 ## Details
