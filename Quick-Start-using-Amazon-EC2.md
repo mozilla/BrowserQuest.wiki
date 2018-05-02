@@ -16,6 +16,8 @@ apt-get install -y curl build-essential pkg-config bison git npm nodejs
 
 git clone https://github.com/mozilla/BrowserQuest.git
 
+sed -ie 's/"websocket-server": ">0"/"node-websocket": "git://github.com/ThisIsMissEm/node-websocket-server.git"/g' package.json
+
 sed -ie 's/"sanitizer": ">0"/"sanitizer": ">0.0.0"/g' package.json
 
 sed -ie 's/"memcache": ">0"/"memcache": ">0.0.0"/g' package.json
@@ -37,6 +39,8 @@ sed -e "s/Set production websocket host here/`cat public.ip`/g" config_build.jso
 sed -e "s/Set local dev websocket host here/`cat public.ip`/g" config_local.json-dist > config_local.json
 
 cd ../..
+
+ln -s /usr/bin/nodejs /usr/bin/node
 
 screen -S client -dm bash -c "cd client;http-server"
 
