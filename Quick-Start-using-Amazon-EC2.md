@@ -22,7 +22,7 @@ sed -ie 's/"sanitizer": ">0"/"sanitizer": ">0.0.0"/g' package.json
 
 sed -ie 's/"memcache": ">0"/"memcache": ">0.0.0"/g' package.json
 
-npm install underscore log bison websocket websocket-server sanitizer memcache
+npm install -d
 
 cd BrowserQuest/client
 
