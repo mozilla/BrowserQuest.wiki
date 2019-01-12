@@ -11,6 +11,7 @@ Mozilla does not currently have the resources to maintain BrowserQuest, but you 
 * Demo (not always online, sorry): http://browserquest.codevolution.com
 * Tap Tap Adventure - Extreme BrowserQuest expansion: http://taptapadventure.com
 * [0xMatt/BrowserQuest](https://github.com/0xMatt/BrowserQuest) - BrowserQuest updated with modern development tools like webpack & converted to typescript.
+* [WTF-Adventure](https://github.com/design1online/WTF-Adventure) - Expands upon Tap Tap Adventure but updated for babel ES6, webpack, browsersync and includes documentation and unit tests.
 
 **French**
 * Orientation : http://www.orientation.auvergne.fr/jeu/client/
