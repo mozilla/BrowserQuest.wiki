@@ -29,7 +29,6 @@ Mozilla does not currently have the resources to maintain BrowserQuest, but you 
 
 **Android**
 * [BrowserQuest for Android](https://github.com/Rudloff/browserquest-android) - BrowserQuest client, [available in the Android store](https://play.google.com/store/apps/details?id=fr.strasweb.browserquest)
-* Tap Tap Adventure - BrowserQuest expansion to [Google Play Store](https://play.google.com/store/apps/details?id=net.udeva.TTA)
 
 **Windows Phone**
 * [BrowserQuest for Windows Phone](http://www.windowsphone.com/en-US/store/app/browserquest/9df4ba1e-fa73-40d1-b391-4773d287db35) - BrowserQuest, in Windows Phone store
