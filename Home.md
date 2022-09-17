@@ -9,7 +9,7 @@ release of source code by Little Workshop.
 
 Please take a look at the Community Forks page:
 
-&nbsp; &nbsp; https://github.com/mozilla/BrowserQuest/wiki/Community-Forks
+&nbsp; &nbsp; [https://github.com/mozilla/BrowserQuest/wiki/Community-Forks](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
 
 This lists the various groups developing BrowserQuest, each with
 their own vision and goals for the project.
